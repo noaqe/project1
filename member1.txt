@@ -1,0 +1,1 @@
+Idea: A campus swap board where students can lend textbooks and lab supplies to classmates.
